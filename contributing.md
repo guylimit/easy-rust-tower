@@ -164,6 +164,6 @@ did nothing" when they simply never restarted.
 
 ---
 
-*Rust · Updated 2026-12-06 · Shared under the MIT License*
+*Rust · Updated 2026-12-08 · Shared under the MIT License*
 
-<!-- last reviewed 2026-12-06 -->
+<!-- last reviewed 2026-12-08 -->
